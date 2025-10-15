@@ -394,6 +394,7 @@ span {
 #container3 {
     position: relative;
     height: 300px;
+    align-items: center;
 }
 
 
